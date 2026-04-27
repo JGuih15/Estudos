@@ -1,0 +1,11 @@
+n1 = int(input('digite 1 numero:'))
+n2 = int(input('digite outro numero:'))
+rq1 = n1 ** (1/2)
+rq2 = n2 ** (1/2)
+
+print('Antecessor de {}:{:=^5}, sucessor de {}:{:=^5}'.format(n1, n1-1, n1, n1+1))
+print('Antecessor de {}:{:=^5}, sucessor de {}:{:=^5}'.format(n2, n2-1, n2, n2+1))
+print("Dobro de {}: {} e de {}:{}".format(n1, n1*2, n2, n2*2))
+print('tripo de {}: {} e de {}: {}'.format(n1, 3*n1, n2, n2*3))
+print('raiz quadrada de {}:{:.3f}'.format(n1, rq1))
+print('Raiz quadrada de {}:{:.3f}'.format(n2, rq2))
