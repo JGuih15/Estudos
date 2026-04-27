@@ -1,0 +1,3 @@
+print("""mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj""")
